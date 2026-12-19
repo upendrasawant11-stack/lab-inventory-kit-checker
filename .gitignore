@@ -1,0 +1,12 @@
+# Build output
+build/
+*.o
+*.exe
+a.out
+kitcheck
+
+# Editor and system files
+.vscode/
+*.swp
+.DS_Store
+core
