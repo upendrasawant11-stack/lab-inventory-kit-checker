@@ -11,7 +11,8 @@
 | Student name | Upendra Sawant   |
 | Exam seat  no. | S2612126 |
 | Division / Batch | Div 1  |
-| Project title | Smart Electronics Lab Inventory and Kit Availability System |
+| Guided by | Prof. vaishali gongane |
+| Project title | Smart Electronics  Lab Inventory and Kit Availability System |
 | GitHub repository | https://github.com/upendrasawant11-stack/lab-inventory-kit-checker |
 
 ## 3. Engineering Scenario
