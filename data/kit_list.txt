@@ -1,0 +1,7 @@
+# Temperature monitor project
+# componentId|requiredQty
+R101|10
+C201|4
+S401|2
+M501|1
+O601|5

@@ -56,6 +56,16 @@ int isValidName(const char *name)
         return 0;
     }
 
+    /* '|' separates the fields in the data file and control characters
+     * (such as tab) would damage it, so neither is allowed in a name. */
+    for (i = 0; i < length; i++)
+    {
+        if (name[i] == '|' || iscntrl((unsigned char)name[i]))
+        {
+            return 0;
+        }
+    }
+
     /* A name made only of spaces is not allowed. */
     for (i = 0; i < length; i++)
     {

@@ -11,6 +11,10 @@
 extern "C" {
 #endif
 
+/* Sort directions for sortByQuantity and sortByPrice. */
+#define SORT_ASCENDING   1
+#define SORT_DESCENDING  0
+
 /* Make an empty inventory (count = 0).
  * Returns SUCCESS or ERR_NULL. */
 StatusCode initInventory(Inventory *inv);
@@ -44,7 +48,7 @@ StatusCode updatePrice(Inventory *inv, const char *id, double newPrice);
  * Returns SUCCESS, ERR_NULL or ERR_NOT_FOUND. */
 StatusCode deleteComponent(Inventory *inv, const char *id);
 
-/* Sort by quantity (FR-08). ascending = 1 for low to high, 0 for high to low.
+/* Sort by quantity (FR-08). ascending = SORT_ASCENDING (low to high) or SORT_DESCENDING.
  * Records with equal quantity keep their order. Returns SUCCESS or ERR_NULL. */
 StatusCode sortByQuantity(Inventory *inv, int ascending);
 

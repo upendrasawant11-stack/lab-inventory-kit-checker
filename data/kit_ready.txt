@@ -1,0 +1,6 @@
+# Blinking light project (all parts are in stock)
+# componentId|requiredQty
+R102|10
+C202|4
+I302|1
+O601|5

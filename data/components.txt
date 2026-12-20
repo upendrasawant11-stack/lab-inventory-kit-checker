@@ -1,0 +1,12 @@
+# id|name|type|quantity|minStock|unitPrice
+# type: 0 RESISTOR, 1 CAPACITOR, 2 IC, 3 SENSOR, 4 MODULE, 5 OTHER
+R101|Resistor 10k|0|8|20|1.50
+R102|Resistor 220 ohm|0|150|50|0.50
+C201|Capacitor 100uF|1|40|10|3.00
+C202|Capacitor 10nF|1|120|30|1.00
+I301|ATmega328P|2|5|3|250.00
+I302|NE555 Timer|2|12|5|18.00
+S401|DHT11 Sensor|3|3|5|120.00
+S402|LDR Sensor|3|25|10|15.00
+M501|Arduino Uno|4|0|2|550.00
+O601|Red LED 5mm|5|200|50|1.00

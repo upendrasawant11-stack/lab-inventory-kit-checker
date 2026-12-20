@@ -64,6 +64,13 @@ TEST(NameValidation, RejectsTooLongName)
     EXPECT_EQ(0, isValidName("123456789012345678901234567890"));
 }
 
+TEST(NameValidation, RejectsPipeAndControlCharacters)
+{
+    EXPECT_EQ(0, isValidName("Cap|100uF"));
+    EXPECT_EQ(0, isValidName("Cap\t100uF"));
+    EXPECT_EQ(0, isValidName("Cap\n"));
+}
+
 /* ---------- isValidQuantity ---------- */
 
 TEST(QuantityValidation, AcceptsZero)                     /* T-04 */

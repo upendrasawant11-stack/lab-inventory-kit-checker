@@ -10,3 +10,6 @@ kitcheck
 *.swp
 .DS_Store
 core
+
+# Temporary files made by the unit tests
+kitcheck_test_*
